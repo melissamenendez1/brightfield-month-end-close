@@ -1,0 +1,28 @@
+Date,Bank_Account,Description,Amount
+2026-10-31,Debt Service Reserve,Interest earned,1312.5
+2026-10-01,Operating,First Plains Bank loan payment,-52266.44
+2026-10-01,Operating,First Plains Bank construction loan interest,-6500.0
+2026-10-01,Operating,Land lease payments (3),-8600.0
+2026-10-02,Operating,Transfer to payroll account,-8612.0
+2026-10-09,Operating,ACH payment Mesa Build Co.,-30000.0
+2026-10-09,Operating,ACH payment Clearwater CPA,-5500.0
+2026-10-09,Operating,ACH payment Alpine Office,-3000.0
+2026-10-15,Operating,Deposit Front Range Power REC Q3,96433.38
+2026-10-16,Operating,Transfer to payroll account,-8612.0
+2026-10-16,Operating,GridSoft settlement,46275.15
+2026-10-20,Operating,Benefits providers,-1600.0
+2026-10-23,Operating,GridSoft settlement,55140.58
+2026-10-23,Operating,ACH payment Summit Solar Services,-19000.0
+2026-10-23,Operating,ACH payment Front Range Power,-3845.0
+2026-10-23,Operating,ACH payment Ledgerwise Accounting,-9500.0
+2026-10-27,Operating,ACH payment Volt Electric,-6400.0
+2026-10-27,Operating,"Returned ACH payment, insufficient funds (subscriber #10482)",-145.0
+2026-10-28,Operating,First Plains Bank construction draw,400000.0
+2026-10-30,Operating,GridSoft settlement,61782.41
+2026-10-31,Operating,Monthly account fee,-85.0
+2026-10-31,Operating,Interest earned,42.18
+2026-11-02,Operating,GridSoft settlement,40134.83
+2026-10-02,Payroll,Transfer from operating account,8612.0
+2026-10-05,Payroll,PayStream payroll and taxes,-8612.0
+2026-10-16,Payroll,Transfer from operating account,8612.0
+2026-10-20,Payroll,PayStream payroll and taxes,-8612.0

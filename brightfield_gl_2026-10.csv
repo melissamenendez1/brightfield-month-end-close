@@ -1,0 +1,78 @@
+JE_ID,Date,Source,Account,Account_Name,Description,Vendor_or_Customer,Reference,Debit,Credit,Entered_By
+JE-2610-001,2026-10-01,Bank,2200,Accrued Interest - Term Loan,September interest,First Plains Bank,ACH 1001,28769.95,0.0,ledgerwise.staff
+JE-2610-001,2026-10-01,Bank,2500,Term Loan - Current Portion,Principal,First Plains Bank,ACH 1001,23496.49,0.0,ledgerwise.staff
+JE-2610-001,2026-10-01,Bank,1000,Cash - Operating,Term loan payment #33,First Plains Bank,ACH 1001,0.0,52266.44,ledgerwise.staff
+JE-2610-002,2026-10-01,Bank,2210,Accrued Interest - Construction Loan,"Construction loan interest, September",First Plains Bank,ACH 1002,6500.0,0.0,ledgerwise.staff
+JE-2610-002,2026-10-01,Bank,1000,Cash - Operating,"Construction loan interest, September",First Plains Bank,ACH 1002,0.0,6500.0,ledgerwise.staff
+JE-2610-003,2026-10-01,Bank,5100,Land Lease Expense,"Land lease payments, October","Meadow, Ridge and Prairie landowners",ACH 1003,8600.0,0.0,ledgerwise.staff
+JE-2610-003,2026-10-01,Bank,1000,Cash - Operating,"Land lease payments, October","Meadow, Ridge and Prairie landowners",ACH 1003,0.0,8600.0,ledgerwise.staff
+JE-2610-004,2026-10-02,Bank,1005,Cash - Payroll,Fund payroll account,,TRF 1004,8612.0,0.0,ledgerwise.staff
+JE-2610-004,2026-10-02,Bank,1000,Cash - Operating,Fund payroll account,,TRF 1004,0.0,8612.0,ledgerwise.staff
+JE-2610-005,2026-10-05,Payroll,2110,Accrued Payroll,"Payroll, Sept 16-30",PayStream Payroll,PR-2619,8612.0,0.0,ledgerwise.staff
+JE-2610-005,2026-10-05,Payroll,1005,Cash - Payroll,"Payroll, Sept 16-30",PayStream Payroll,PR-2619,0.0,8612.0,ledgerwise.staff
+JE-2610-006,2026-10-05,AP,2100,Accrued Expenses,Summit Solar Services September O&M,Summit Solar Services,SSS-0930,19000.0,0.0,ledgerwise.staff
+JE-2610-006,2026-10-05,AP,2000,Accounts Payable,Summit Solar Services September O&M,Summit Solar Services,SSS-0930,0.0,19000.0,ledgerwise.staff
+JE-2610-013,2026-10-06,AP,2100,Accrued Expenses,Ledgerwise September accounting services,Ledgerwise Accounting,LW-0930,9500.0,0.0,ledgerwise.staff
+JE-2610-013,2026-10-06,AP,2000,Accounts Payable,Ledgerwise September accounting services,Ledgerwise Accounting,LW-0930,0.0,9500.0,ledgerwise.staff
+JE-2610-007,2026-10-08,AP,2100,Accrued Expenses,Front Range Power September interconnection,Front Range Power,FRP-55180,3845.0,0.0,ledgerwise.staff
+JE-2610-007,2026-10-08,AP,2000,Accounts Payable,Front Range Power September interconnection,Front Range Power,FRP-55180,0.0,3845.0,ledgerwise.staff
+JE-2610-008,2026-10-09,AP,2000,Accounts Payable,Payment to Mesa Build Co.,Mesa Build Co.,ACH 1005,30000.0,0.0,ledgerwise.staff
+JE-2610-008,2026-10-09,AP,1000,Cash - Operating,Payment to Mesa Build Co.,Mesa Build Co.,ACH 1005,0.0,30000.0,ledgerwise.staff
+JE-2610-009,2026-10-09,AP,2000,Accounts Payable,Payment to Clearwater CPA,Clearwater CPA,ACH 1006,5500.0,0.0,ledgerwise.staff
+JE-2610-009,2026-10-09,AP,1000,Cash - Operating,Payment to Clearwater CPA,Clearwater CPA,ACH 1006,0.0,5500.0,ledgerwise.staff
+JE-2610-010,2026-10-09,AP,2000,Accounts Payable,Payment to Alpine Office,Alpine Office,ACH 1007,3000.0,0.0,ledgerwise.staff
+JE-2610-010,2026-10-09,AP,1000,Cash - Operating,Payment to Alpine Office,Alpine Office,ACH 1007,0.0,3000.0,ledgerwise.staff
+JE-2610-011,2026-10-10,Billing,1100,Accounts Receivable - Subscribers,"Subscriber billing, September energy",Subscribers,BILL-2609,203050.35,0.0,ledgerwise.senior
+JE-2610-011,2026-10-10,Billing,1150,Unbilled Revenue,Reverse September unbilled estimate,Subscribers,BILL-2609,0.0,202900.0,ledgerwise.senior
+JE-2610-011,2026-10-10,Billing,4000,Subscriber Revenue,True-up to actual billing,Subscribers,BILL-2609,0.0,150.35,ledgerwise.senior
+JE-2610-012,2026-10-12,AP,6100,Billing Platform,GridSoft autopay module,GridSoft Billing,GS-8820,750.0,0.0,ledgerwise.staff
+JE-2610-012,2026-10-12,AP,2000,Accounts Payable,GridSoft autopay module,GridSoft Billing,GS-8820,0.0,750.0,ledgerwise.staff
+JE-2610-014,2026-10-14,AP,6410,Office and Administrative,Office supplies,Cascade Office Supply,CO-7716,640.0,0.0,ledgerwise.staff
+JE-2610-014,2026-10-14,AP,2000,Accounts Payable,Office supplies,Cascade Office Supply,CO-7716,0.0,640.0,ledgerwise.staff
+JE-2610-021,2026-10-15,Bank,1000,Cash - Operating,Q3 renewable energy certificate payment,Front Range Power,DEP-1015,96433.38,0.0,ledgerwise.staff
+JE-2610-021,2026-10-15,Bank,1120,Accounts Receivable - Utility,Q3 renewable energy certificate payment,Front Range Power,DEP-1015,0.0,96433.38,ledgerwise.staff
+JE-2610-015,2026-10-16,AP,5010,Repairs,Ridge inverter replacement,Volt Electric,VE-4471,6400.0,0.0,ledgerwise.staff
+JE-2610-015,2026-10-16,AP,2000,Accounts Payable,Ridge inverter replacement,Volt Electric,VE-4471,0.0,6400.0,ledgerwise.staff
+JE-2610-022,2026-10-16,Bank,1005,Cash - Payroll,Fund payroll account,,TRF 1008,8612.0,0.0,ledgerwise.staff
+JE-2610-022,2026-10-16,Bank,1000,Cash - Operating,Fund payroll account,,TRF 1008,0.0,8612.0,ledgerwise.staff
+JE-2610-026,2026-10-16,Bank,1000,Cash - Operating,Subscriber payments received,GridSoft Billing settlement,DEP-1016,46275.15,0.0,ledgerwise.staff
+JE-2610-026,2026-10-16,Bank,6120,Payment Processing Fees,Payment processing fees,GridSoft Billing settlement,DEP-1016,562.05,0.0,ledgerwise.staff
+JE-2610-026,2026-10-16,Bank,1100,Accounts Receivable - Subscribers,Subscriber payments received,GridSoft Billing settlement,DEP-1016,0.0,46837.2,ledgerwise.staff
+JE-2610-016,2026-10-20,AP,1600,Construction in Progress - Canyon,Mesa Build transformer pad and fencing,Mesa Build Co.,MB-2207,18700.0,0.0,ledgerwise.staff
+JE-2610-016,2026-10-20,AP,2000,Accounts Payable,Mesa Build transformer pad and fencing,Mesa Build Co.,MB-2207,0.0,18700.0,ledgerwise.staff
+JE-2610-023,2026-10-20,Payroll,6000,Salaries and Wages,"Payroll, Oct 1-15",PayStream Payroll,PR-2620,8000.0,0.0,ledgerwise.staff
+JE-2610-023,2026-10-20,Payroll,6010,Payroll Taxes,"Payroll, Oct 1-15",PayStream Payroll,PR-2620,612.0,0.0,ledgerwise.staff
+JE-2610-023,2026-10-20,Payroll,1005,Cash - Payroll,"Payroll, Oct 1-15",PayStream Payroll,PR-2620,0.0,8612.0,ledgerwise.staff
+JE-2610-024,2026-10-20,Bank,6020,Employee Benefits,Health insurance and 401(k) contributions,Benefits providers,ACH 1009,1600.0,0.0,ledgerwise.staff
+JE-2610-024,2026-10-20,Bank,1000,Cash - Operating,Health insurance and 401(k) contributions,Benefits providers,ACH 1009,0.0,1600.0,ledgerwise.staff
+JE-2610-025,2026-10-20,Billing,1100,Accounts Receivable - Subscribers,Late fees on overdue bills,Subscribers,LATE-2610,620.0,0.0,ledgerwise.senior
+JE-2610-025,2026-10-20,Billing,4200,Late Fees,Late fees on overdue bills,Subscribers,LATE-2610,0.0,620.0,ledgerwise.senior
+JE-2610-017,2026-10-22,AP,6300,Subscriber Acquisition,Subscriber referral campaign,Trailhead Marketing,TL-0412,2400.0,0.0,ledgerwise.staff
+JE-2610-017,2026-10-22,AP,2000,Accounts Payable,Subscriber referral campaign,Trailhead Marketing,TL-0412,0.0,2400.0,ledgerwise.staff
+JE-2610-027,2026-10-23,Bank,1000,Cash - Operating,Subscriber payments received,GridSoft Billing settlement,DEP-1023,55140.58,0.0,ledgerwise.staff
+JE-2610-027,2026-10-23,Bank,6120,Payment Processing Fees,Payment processing fees,GridSoft Billing settlement,DEP-1023,669.72,0.0,ledgerwise.staff
+JE-2610-027,2026-10-23,Bank,1100,Accounts Receivable - Subscribers,Subscriber payments received,GridSoft Billing settlement,DEP-1023,0.0,55810.3,ledgerwise.staff
+JE-2610-031,2026-10-23,AP,2000,Accounts Payable,Payment to Summit Solar Services,Summit Solar Services,ACH 1010,19000.0,0.0,ledgerwise.staff
+JE-2610-031,2026-10-23,AP,1000,Cash - Operating,Payment to Summit Solar Services,Summit Solar Services,ACH 1010,0.0,19000.0,ledgerwise.staff
+JE-2610-032,2026-10-23,AP,2000,Accounts Payable,Payment to Front Range Power,Front Range Power,ACH 1011,3845.0,0.0,ledgerwise.staff
+JE-2610-032,2026-10-23,AP,1000,Cash - Operating,Payment to Front Range Power,Front Range Power,ACH 1011,0.0,3845.0,ledgerwise.staff
+JE-2610-033,2026-10-23,AP,2000,Accounts Payable,Payment to Ledgerwise Accounting,Ledgerwise Accounting,ACH 1013,9500.0,0.0,ledgerwise.staff
+JE-2610-033,2026-10-23,AP,1000,Cash - Operating,Payment to Ledgerwise Accounting,Ledgerwise Accounting,ACH 1013,0.0,9500.0,ledgerwise.staff
+JE-2610-018,2026-10-25,AP,1220,Prepaid Other,"November office rent, paid in advance",Northgate Properties,NP-1101,1800.0,0.0,ledgerwise.staff
+JE-2610-018,2026-10-25,AP,2000,Accounts Payable,"November office rent, paid in advance",Northgate Properties,NP-1101,0.0,1800.0,ledgerwise.staff
+JE-2610-019,2026-10-26,AP,1600,Construction in Progress - Canyon,Canyon progress billing #6,Mesa Build Co.,MB-2215,412000.0,0.0,ledgerwise.staff
+JE-2610-019,2026-10-26,AP,2000,Accounts Payable,Canyon progress billing #6,Mesa Build Co.,MB-2215,0.0,412000.0,ledgerwise.staff
+JE-2610-034,2026-10-27,AP,2000,Accounts Payable,Payment to Volt Electric,Volt Electric,ACH 1012,6400.0,0.0,ledgerwise.staff
+JE-2610-034,2026-10-27,AP,1000,Cash - Operating,Payment to Volt Electric,Volt Electric,ACH 1012,0.0,6400.0,ledgerwise.staff
+JE-2610-020,2026-10-28,AP,6200,Professional Fees,Interim audit fieldwork,Clearwater CPA,CC-3391,6500.0,0.0,ledgerwise.staff
+JE-2610-020,2026-10-28,AP,2000,Accounts Payable,Interim audit fieldwork,Clearwater CPA,CC-3391,0.0,6500.0,ledgerwise.staff
+JE-2610-030,2026-10-28,Bank,1000,Cash - Operating,Construction loan draw #7,First Plains Bank,DRAW-07,400000.0,0.0,ledgerwise.senior
+JE-2610-030,2026-10-28,Bank,2650,Construction Loan - Canyon,Construction loan draw #7,First Plains Bank,DRAW-07,0.0,400000.0,ledgerwise.senior
+JE-2610-028,2026-10-30,Bank,1000,Cash - Operating,Subscriber payments received,GridSoft Billing settlement,DEP-1030,61782.41,0.0,ledgerwise.staff
+JE-2610-028,2026-10-30,Bank,6120,Payment Processing Fees,Payment processing fees,GridSoft Billing settlement,DEP-1030,750.39,0.0,ledgerwise.staff
+JE-2610-028,2026-10-30,Bank,1100,Accounts Receivable - Subscribers,Subscriber payments received,GridSoft Billing settlement,DEP-1030,0.0,62532.8,ledgerwise.staff
+JE-2610-035,2026-10-30,AP,2000,Accounts Payable,Payment to Clearwater CPA,Clearwater CPA,CHK 1047,6500.0,0.0,ledgerwise.staff
+JE-2610-035,2026-10-30,AP,1000,Cash - Operating,Payment to Clearwater CPA,Clearwater CPA,CHK 1047,0.0,6500.0,ledgerwise.staff
+JE-2610-029,2026-10-31,Bank,1000,Cash - Operating,Subscriber payments received,GridSoft Billing settlement,DEP-1031,40134.83,0.0,ledgerwise.staff
+JE-2610-029,2026-10-31,Bank,6120,Payment Processing Fees,Payment processing fees,GridSoft Billing settlement,DEP-1031,487.47,0.0,ledgerwise.staff
+JE-2610-029,2026-10-31,Bank,1100,Accounts Receivable - Subscribers,Subscriber payments received,GridSoft Billing settlement,DEP-1031,0.0,40622.3,ledgerwise.staff

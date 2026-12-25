@@ -1,0 +1,67 @@
+Account,Account_Name,Type,Normal_Balance,Statement,Statement_Line,Description
+1000,Cash - Operating,Asset,Debit,Balance sheet,Cash and cash equivalents,Main bank account for receipts and payments
+1005,Cash - Payroll,Asset,Debit,Balance sheet,Cash and cash equivalents,Funded each pay period for payroll
+1010,Cash - Debt Service Reserve,Asset,Debit,Balance sheet,Restricted cash,Required by the term loan; about six months of payments
+1100,Accounts Receivable - Subscribers,Asset,Debit,Balance sheet,"Accounts receivable, net","Subscriber bills sent, not yet collected"
+1110,Allowance for Doubtful Accounts,Contra-asset,Credit,Balance sheet,"Accounts receivable, net",Estimated subscriber bills that won't be collected
+1120,Accounts Receivable - Utility,Asset,Debit,Balance sheet,"Accounts receivable, net",Renewable energy certificate payments due from Front Range Power
+1150,Unbilled Revenue,Asset,Debit,Balance sheet,Unbilled revenue,Energy produced but not yet billed to subscribers
+1200,Prepaid Insurance,Asset,Debit,Balance sheet,Prepaid expenses,"Annual insurance paid in January, expensed monthly"
+1210,Prepaid Software,Asset,Debit,Balance sheet,Prepaid expenses,"Annual billing platform subscription, expensed monthly"
+1220,Prepaid Other,Asset,Debit,Balance sheet,Prepaid expenses,Other expenses paid in advance
+1500,Solar Farm - Meadow,Asset,Debit,Balance sheet,"Property, plant and equipment, net","4.0 MW, in service January 2021"
+1510,Solar Farm - Ridge,Asset,Debit,Balance sheet,"Property, plant and equipment, net","4.0 MW, in service January 2023"
+1520,Solar Farm - Prairie,Asset,Debit,Balance sheet,"Property, plant and equipment, net","3.0 MW, in service January 2024"
+1530,Asset Retirement Costs,Asset,Debit,Balance sheet,"Property, plant and equipment, net",Capitalized cost of removing the farms at the end of their lives
+1550,Accumulated Depreciation - Meadow,Contra-asset,Credit,Balance sheet,"Property, plant and equipment, net",Straight-line over 25 years
+1560,Accumulated Depreciation - Ridge,Contra-asset,Credit,Balance sheet,"Property, plant and equipment, net",Straight-line over 25 years
+1570,Accumulated Depreciation - Prairie,Contra-asset,Credit,Balance sheet,"Property, plant and equipment, net",Straight-line over 25 years
+1580,Accumulated Depreciation - Asset Retirement Costs,Contra-asset,Credit,Balance sheet,"Property, plant and equipment, net",Straight-line over the farms' remaining lives
+1600,Construction in Progress - Canyon,Asset,Debit,Balance sheet,Construction in progress,Costs of the 2.0 MW farm under construction; not depreciated until in service
+1700,Right-of-Use Assets - Land Leases,Asset,Debit,Balance sheet,Operating lease right-of-use assets,Land leases under each farm (ASC 842)
+1800,Security Deposits,Asset,Debit,Balance sheet,Other assets,Deposits held by landowners and the utility
+2000,Accounts Payable,Liability,Credit,Balance sheet,Accounts payable,"Vendor bills received, not yet paid"
+2100,Accrued Expenses,Liability,Credit,Balance sheet,Accrued liabilities,"Costs incurred, bills not yet received"
+2110,Accrued Payroll,Liability,Credit,Balance sheet,Accrued liabilities,"Wages earned by employees, not yet paid"
+2150,Accrued Property Taxes,Liability,Credit,Balance sheet,Accrued liabilities,"Built up monthly, paid once a year in April"
+2200,Accrued Interest - Term Loan,Liability,Credit,Balance sheet,Accrued liabilities,"Interest owed, paid on the 1st of the following month"
+2210,Accrued Interest - Construction Loan,Liability,Credit,Balance sheet,Accrued liabilities,"Construction loan interest owed, not yet paid"
+2300,Subscriber Credits and Prepayments,Liability,Credit,Balance sheet,Deferred revenue,Subscriber payments received before the energy is delivered
+2400,Operating Lease Liability - Current,Liability,Credit,Balance sheet,"Operating lease liabilities, current",Lease payments due in the next 12 months
+2500,Term Loan - Current Portion,Liability,Credit,Balance sheet,Current portion of long-term debt,Principal due in the next 12 months
+2600,Term Loan - Long-Term Portion,Liability,Credit,Balance sheet,"Long-term debt, net",Principal due after 12 months
+2610,Unamortized Debt Issuance Costs,Contra-liability,Debit,Balance sheet,"Long-term debt, net","Loan fees, amortized to interest expense over the loan's life"
+2650,Construction Loan - Canyon,Liability,Credit,Balance sheet,Construction loan,Funds Canyon's construction; converts to a term loan when the farm starts operating
+2700,Operating Lease Liability - Long-Term,Liability,Credit,Balance sheet,"Operating lease liabilities, long-term",Lease payments due after 12 months
+2800,Asset Retirement Obligation,Liability,Credit,Balance sheet,Asset retirement obligation,Present value of the cost to remove the farms and restore the land
+3000,Members' Capital,Equity,Credit,Balance sheet,Members' equity,Cash contributed by the owners
+3100,Retained Earnings,Equity,Credit,Balance sheet,Members' equity,Profits kept in the business
+3200,Member Distributions,Contra-equity,Debit,Balance sheet,Members' equity,Cash paid out to the owners this year
+4000,Subscriber Revenue,Revenue,Credit,Income statement,Revenue,Energy sold to subscribers
+4100,Renewable Energy Certificate Revenue,Revenue,Credit,Income statement,Revenue,Certificates sold to Front Range Power
+4200,Late Fees,Revenue,Credit,Income statement,Revenue,Fees on overdue subscriber bills
+5000,Operations and Maintenance,Expense,Debit,Income statement,Cost of revenue,Contractor's fixed monthly fee for maintaining the farms
+5010,Repairs,Expense,Debit,Income statement,Cost of revenue,"Unscheduled repairs, such as inverters and fencing"
+5100,Land Lease Expense,Expense,Debit,Income statement,Cost of revenue,Operating lease cost for the land under each farm
+5200,Insurance Expense,Expense,Debit,Income statement,Cost of revenue,Property and liability insurance for the farms
+5300,Property Tax Expense,Expense,Debit,Income statement,Cost of revenue,Property taxes on the farms
+5400,Utility Interconnection and Metering,Expense,Debit,Income statement,Cost of revenue,Monthly utility charges for connecting to the grid
+5500,Depreciation Expense,Expense,Debit,Income statement,Cost of revenue,Depreciation of the solar farms
+5510,Accretion Expense,Expense,Debit,Income statement,Cost of revenue,Monthly increase in the asset retirement obligation
+6000,Salaries and Wages,Expense,Debit,Income statement,General and administrative,Employee pay
+6010,Payroll Taxes,Expense,Debit,Income statement,General and administrative,Employer payroll taxes
+6020,Employee Benefits,Expense,Debit,Income statement,General and administrative,Health insurance and retirement contributions
+6100,Billing Platform,Expense,Debit,Income statement,General and administrative,Subscriber billing and customer portal software
+6110,Software and Subscriptions,Expense,Debit,Income statement,General and administrative,"Accounting, office and other software"
+6120,Payment Processing Fees,Expense,Debit,Income statement,General and administrative,Card and bank transfer fees on subscriber payments
+6200,Professional Fees,Expense,Debit,Income statement,General and administrative,"Audit, tax and legal fees"
+6210,Outsourced Accounting,Expense,Debit,Income statement,General and administrative,"Monthly fee to the outside accounting firm (bookkeeping, close and reporting)"
+6300,Subscriber Acquisition,Expense,Debit,Income statement,General and administrative,Marketing and referral bonuses for new subscribers
+6400,Office Rent,Expense,Debit,Income statement,General and administrative,Office space
+6410,Office and Administrative,Expense,Debit,Income statement,General and administrative,"Supplies, phones and other office costs"
+6420,Travel,Expense,Debit,Income statement,General and administrative,Site visits and business travel
+6500,Bad Debt Expense,Expense,Debit,Income statement,General and administrative,Change in the allowance for doubtful accounts
+6600,Bank Fees,Expense,Debit,Income statement,General and administrative,Account and wire fees
+7000,Interest Expense - Term Loan,Expense,Debit,Income statement,Interest expense,Interest on the term loan
+7010,Amortization of Debt Issuance Costs,Expense,Debit,Income statement,Interest expense,Loan fees spread over the loan's life
+7100,Interest Income,Revenue,Credit,Income statement,Other income,Interest earned on the debt service reserve

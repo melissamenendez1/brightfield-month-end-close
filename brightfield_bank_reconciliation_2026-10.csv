@@ -1,0 +1,19 @@
+Account,Section,Item,Amount
+Cash - Operating,Bank side,Balance per bank statement Oct 31,781008.26
+Cash - Operating,Bank side,Add: deposit in transit (GridSoft settlement Oct 31; cleared Nov 2),40134.83
+Cash - Operating,Bank side,Less: outstanding check 1047 (Clearwater CPA),-6500.0
+Cash - Operating,Bank side,Adjusted bank balance,814643.09
+Cash - Operating,Book side,Balance per general ledger Oct 31,814830.91
+Cash - Operating,Book side,Less: returned ACH payment (subscriber #10482),-145.0
+Cash - Operating,Book side,Less: monthly account fee,-85.0
+Cash - Operating,Book side,Add: interest earned,42.18
+Cash - Operating,Book side,Adjusted book balance,814643.09
+Cash - Operating,Check,Difference (should be zero),0.0
+Cash - Debt Service Reserve,Bank side,Balance per bank statement Oct 31,316312.5
+Cash - Debt Service Reserve,Book side,Balance per general ledger Oct 31,315000.0
+Cash - Debt Service Reserve,Book side,Add: interest earned,1312.5
+Cash - Debt Service Reserve,Book side,Adjusted book balance,316312.5
+Cash - Debt Service Reserve,Check,Difference (should be zero),0.0
+Cash - Payroll,Bank side,Balance per bank statement Oct 31,6000.0
+Cash - Payroll,Book side,Balance per general ledger Oct 31,6000.0
+Cash - Payroll,Check,Difference (should be zero),0.0

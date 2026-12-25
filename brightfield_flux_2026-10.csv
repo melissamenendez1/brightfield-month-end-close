@@ -1,0 +1,29 @@
+Account,Account_Name,September,October,Change,Change_Pct,Explain,Explanation
+4000,Subscriber Revenue,202900.0,181500.35,-21399.65,-0.1055,True,"October produced 1,612,000 kWh vs. 1,804,892 in September (-10.7%): shorter, lower-sun fall days. Partly offset by a $150.35 true-up of September's billing."
+4100,Renewable Energy Certificate Revenue,27073.38,24180.0,-2893.38,-0.1069,True,"Certificates are earned per kWh ($0.015), so they fell with production."
+4200,Late Fees,560.0,620.0,60.0,0.1071,False,
+5000,Operations and Maintenance,19000.0,19000.0,0.0,0.0,False,
+5010,Repairs,2655.0,6400.0,3745.0,1.4105,True,"Ridge inverter replacement (Volt Electric VE-4471, $6,400) vs. a $2,655 Meadow fence repair in September. One-time repair."
+5100,Land Lease Expense,8600.0,8600.0,0.0,0.0,False,
+5200,Insurance Expense,4000.0,4000.0,0.0,0.0,False,
+5300,Property Tax Expense,14000.0,14000.0,0.0,0.0,False,
+5400,Utility Interconnection and Metering,3845.0,3845.0,0.0,0.0,False,
+5500,Depreciation Expense,59427.53,59427.53,0.0,0.0,False,
+5510,Accretion Expense,1007.47,1011.67,4.2,0.0042,False,
+6000,Salaries and Wages,16000.0,16000.0,0.0,0.0,False,
+6010,Payroll Taxes,1224.0,1224.0,0.0,0.0,False,
+6020,Employee Benefits,1600.0,1600.0,0.0,0.0,False,
+6100,Billing Platform,2500.0,3250.0,750.0,0.3,False,
+6110,Software and Subscriptions,0.0,0.0,0.0,,False,
+6120,Payment Processing Fees,2436.0,2469.63,33.63,0.0138,False,
+6200,Professional Fees,888.89,7388.89,6500.0,7.3125,True,"Clearwater CPA interim audit fieldwork ($6,500, CC-3391), billed once a year in October, on top of the usual $888.89 monthly accrual for the year-end audit."
+6210,Outsourced Accounting,9500.0,9500.0,0.0,0.0,False,
+6300,Subscriber Acquisition,1200.0,2400.0,1200.0,1.0,False,
+6400,Office Rent,1800.0,1800.0,0.0,0.0,False,
+6410,Office and Administrative,820.0,640.0,-180.0,-0.2195,False,
+6420,Travel,0.0,0.0,0.0,,False,
+6500,Bad Debt Expense,600.0,1005.38,405.38,0.6756,False,
+6600,Bank Fees,85.0,85.0,0.0,0.0,False,
+7000,Interest Expense - Term Loan,28769.95,28642.68,-127.27,-0.0044,False,
+7010,Amortization of Debt Issuance Costs,388.89,388.89,0.0,0.0,False,
+7100,Interest Income,1351.85,1354.68,2.83,0.0021,False,

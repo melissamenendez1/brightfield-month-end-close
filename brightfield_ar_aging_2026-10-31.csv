@@ -1,0 +1,6 @@
+Age_Bucket,Bills_From,Subscribers,Amount_Due,Allowance_Rate,Allowance_Required
+1-30 days past due,September energy (due Oct 30),238,15824.35,0.02,316.49
+31-60 days past due,August energy (due Sept 30),56,5946.20,0.15,891.93
+61-90 days past due,July energy (due Aug 30),24,2792.00,0.40,1116.80
+Over 90 days past due,June energy and earlier,16,1850.20,0.80,1480.16
+Total,,334,26412.75,,3805.38

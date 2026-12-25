@@ -1,0 +1,39 @@
+Account,Account_Name,Type,Statement_Line,Balance_2026_09_30
+1000,Cash - Operating,Asset,Cash and cash equivalents,285000.0
+1005,Cash - Payroll,Asset,Cash and cash equivalents,6000.0
+1010,Cash - Debt Service Reserve,Asset,Restricted cash,315000.0
+1100,Accounts Receivable - Subscribers,Asset,"Accounts receivable, net",28400.0
+1110,Allowance for Doubtful Accounts,Contra-asset,"Accounts receivable, net",-2800.0
+1120,Accounts Receivable - Utility,Asset,"Accounts receivable, net",96433.38
+1150,Unbilled Revenue,Asset,Unbilled revenue,202900.0
+1200,Prepaid Insurance,Asset,Prepaid expenses,12000.0
+1210,Prepaid Software,Asset,Prepaid expenses,7500.0
+1220,Prepaid Other,Asset,Prepaid expenses,4100.0
+1500,Solar Farm - Meadow,Asset,"Property, plant and equipment, net",6400000.0
+1510,Solar Farm - Ridge,Asset,"Property, plant and equipment, net",6400000.0
+1520,Solar Farm - Prairie,Asset,"Property, plant and equipment, net",4800000.0
+1530,Asset Retirement Costs,Asset,"Property, plant and equipment, net",210000.0
+1550,Accumulated Depreciation - Meadow,Contra-asset,"Property, plant and equipment, net",-1472000.0
+1560,Accumulated Depreciation - Ridge,Contra-asset,"Property, plant and equipment, net",-960000.0
+1570,Accumulated Depreciation - Prairie,Contra-asset,"Property, plant and equipment, net",-528000.0
+1580,Accumulated Depreciation - Asset Retirement Costs,Contra-asset,"Property, plant and equipment, net",-25108.7
+1600,Construction in Progress - Canyon,Asset,Construction in progress,2350000.0
+1700,Right-of-Use Assets - Land Leases,Asset,Operating lease right-of-use assets,1220000.0
+1800,Security Deposits,Asset,Other assets,15000.0
+2000,Accounts Payable,Liability,Accounts payable,-38500.0
+2100,Accrued Expenses,Liability,Accrued liabilities,-43000.0
+2110,Accrued Payroll,Liability,Accrued liabilities,-8612.0
+2150,Accrued Property Taxes,Liability,Accrued liabilities,-126000.0
+2200,Accrued Interest - Term Loan,Liability,Accrued liabilities,-28769.95
+2210,Accrued Interest - Construction Loan,Liability,Accrued liabilities,-6500.0
+2300,Subscriber Credits and Prepayments,Liability,Deferred revenue,-3200.0
+2400,Operating Lease Liability - Current,Liability,"Operating lease liabilities, current",-83000.0
+2500,Term Loan - Current Portion,Liability,Current portion of long-term debt,-290511.46
+2600,Term Loan - Long-Term Portion,Liability,"Long-term debt, net",-5020863.52
+2610,Unamortized Debt Issuance Costs,Contra-liability,"Long-term debt, net",57166.67
+2650,Construction Loan - Canyon,Liability,Construction loan,-1200000.0
+2700,Operating Lease Liability - Long-Term,Liability,"Operating lease liabilities, long-term",-1168000.0
+2800,Asset Retirement Obligation,Liability,Asset retirement obligation,-242800.0
+3000,Members' Capital,Equity,Members' equity,-9500000.0
+3100,Retained Earnings,Equity,Members' equity,-1961834.42
+3200,Member Distributions,Contra-equity,Members' equity,300000.0
